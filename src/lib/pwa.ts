@@ -1,3 +1,4 @@
+import { Capacitor } from "@capacitor/core";
 import { registerSW } from "virtual:pwa-register";
 import { canRegisterOfflineApp } from "./pwa-guards";
 
@@ -22,6 +23,7 @@ async function warmOfflinePages(registration?: ServiceWorkerRegistration) {
 }
 
 export function setupOfflineApp() {
+  if (Capacitor.isNativePlatform()) return;
   const allowed = canRegisterOfflineApp({
     production: import.meta.env.PROD,
     hostname: window.location.hostname,

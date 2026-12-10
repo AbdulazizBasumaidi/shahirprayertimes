@@ -21,7 +21,7 @@ const IMAGES: Record<string, string> = {
   "omar-khattab": "/assets/mosques/omar-khattab.jpg",
   saeed: "/assets/mosques/saeed.png",
   noor: "/assets/mosques/noor.png",
-  furqan: "/assets/mosques/furqan.png",
+  furqan: "/assets/mosques/furqan.webp",
   huda: "/assets/mosques/huda.png",
   bakheet: "/assets/mosques/bakheet.jpg",
   iman: "/assets/mosques/iman.png",
