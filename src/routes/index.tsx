@@ -4,7 +4,7 @@ import { ChevronRight, ChevronLeft, Sunrise, Sun, CloudSun, Sunset, Moon, MoonSt
 import { Footer, Page, useNow } from "@/components/AppShell";
 import { InstallButton } from "@/components/InstallButton";
 import { PRAYERS, getTimes, format12, adhanStatus, countdown, gregorian, hijri, weekday, type PrayerKey } from "@/lib/prayer";
-import heroBg from "@/assets/shahir-dusk-2.jpg.asset.json";
+import heroBg from "@/assets/shahir-dusk-2.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -35,7 +35,7 @@ function Index() {
   return (
     <Page>
       <header className="bg-hero animate-rise relative overflow-hidden rounded-3xl p-5 text-primary-foreground shadow-soft">
-        <img src={heroBg.url} alt="" aria-hidden className="absolute inset-0 size-full object-cover opacity-75" />
+        <img src={heroBg} alt="" aria-hidden className="absolute inset-0 size-full object-cover opacity-75" />
         <div className="title-photo-overlay absolute inset-0" />
         <div className="relative">
         <div className="flex items-start justify-between gap-3">

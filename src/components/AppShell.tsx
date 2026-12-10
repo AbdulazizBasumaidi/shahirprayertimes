@@ -1,9 +1,11 @@
 import { Facebook, Instagram } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
-import whatsappAsset from "@/assets/whatsapp.svg.asset.json";
+import whatsappAsset from "@/assets/whatsapp.svg";
 
 function WhatsAppIcon({ className }: { className?: string }) {
-  return <span aria-hidden className={`inline-block bg-primary-foreground ${className ?? ""}`} style={{ mask: `url(${whatsappAsset.url}) center / contain no-repeat`, WebkitMask: `url(${whatsappAsset.url}) center / contain no-repeat` }} />;
+  return <span
+   aria-hidden
+   className={`inline-block bg-primary-foreground ${className ?? ""}`} style={{ mask: `url(${whatsappAsset}) center / contain no-repeat`, WebkitMask: `url(${whatsappAsset}) center / contain no-repeat` }} />;
 }
 
 export function useNow(intervalMs = 1000) {
