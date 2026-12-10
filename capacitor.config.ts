@@ -3,7 +3,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
   appId: "com.shahir.prayertimes",
-  appName: "مواقيت شحير",
+  appName: "مواقيت الصلاة",
   webDir: ".output/public",
 };
 
