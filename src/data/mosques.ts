@@ -1,30 +1,30 @@
 // أوقات الإقامة: عدد الدقائق بعد الأذان لكل صلاة. لإضافة مسجد أضف سطرًا جديدًا بمعرّف فريد.
 export type Offsets = { fajr: number; dhuhr: number; asr: number; maghrib: number; isha: number };
-import bahameedImg from "@/assets/mosques/bahameed.png.asset.json";
-import aishaImg from "@/assets/mosques/aisha.png.asset.json";
-import rahmaShaamilaImg from "@/assets/mosques/rahma-shaamila.png.asset.json";
-import abubakrImg from "@/assets/mosques/abubakr.webp.asset.json";
-import zainabImg from "@/assets/mosques/zainab.png.asset.json";
-import rayyanImg from "@/assets/mosques/rayyan.webp.asset.json";
-import jannaImg from "@/assets/mosques/janna.webp.asset.json";
-import talebAlrizqImg from "@/assets/mosques/taleb-alrizq.webp.asset.json";
-import saberImg from "@/assets/mosques/saber.webp.asset.json";
-import rahmaImg from "@/assets/mosques/rahma.webp.asset.json";
-import banwairImg from "@/assets/mosques/banwair.webp.asset.json";
-import umHatemImg from "@/assets/mosques/um-hatem.webp.asset.json";
-import rahmanImg from "@/assets/mosques/rahman.webp.asset.json";
-import imanImg from "@/assets/mosques/iman.png.asset.json";
-import omarImg from "@/assets/mosques/omar.png.asset.json";
-import salahuddinImg from "@/assets/mosques/salahuddin.png.asset.json";
-import shaheerImg from "@/assets/mosques/shaheer.png.asset.json";
-import ahmedImg from "@/assets/mosques/ahmed.png.asset.json";
+import bahameedImg from "@/assets/mosques/bahameed.png";
+import aishaImg from "@/assets/mosques/aisha.png";
+import rahmaShaamilaImg from "@/assets/mosques/rahma-shaamila.png";
+import abubakrImg from "@/assets/mosques/abubakr.webp";
+import zainabImg from "@/assets/mosques/zainab.png";
+import rayyanImg from "@/assets/mosques/rayyan.webp";
+import jannaImg from "@/assets/mosques/janna.webp";
+import talebAlrizqImg from "@/assets/mosques/taleb-alrizq.webp";
+import saberImg from "@/assets/mosques/saber.webp";
+import rahmaImg from "@/assets/mosques/rahma.webp";
+import banwairImg from "@/assets/mosques/banwair.webp";
+import umHatemImg from "@/assets/mosques/um-hatem.webp";
+import rahmanImg from "@/assets/mosques/rahman.webp";
+import imanImg from "@/assets/mosques/iman.png";
+import omarImg from "@/assets/mosques/omar.png";
+import salahuddinImg from "@/assets/mosques/salahuddin.png";
+import shaheerImg from "@/assets/mosques/shaheer.png";
+import ahmedImg from "@/assets/mosques/ahmed.png";
 
-import omarKhattabImg from "@/assets/mosques/omar-khattab.jpg.asset.json";
-import saeedImg from "@/assets/mosques/saeed.png.asset.json";
-import noorImg from "@/assets/mosques/noor.png.asset.json";
-import furqanImg from "@/assets/mosques/furqan.png.asset.json";
-import hudaImg from "@/assets/mosques/huda.png.asset.json";
-import bakheetImg from "@/assets/mosques/bakheet.jpg.asset.json";
+import omarKhattabImg from "@/assets/mosques/omar-khattab.jpg";
+import saeedImg from "@/assets/mosques/saeed.png";
+import noorImg from "@/assets/mosques/noor.png";
+import furqanImg from "@/assets/mosques/furqan.png";
+import hudaImg from "@/assets/mosques/huda.png";
+import bakheetImg from "@/assets/mosques/bakheet.jpg";
 
 export type Mosque = { id: string; name: string; offsets: Offsets; image?: string | undefined };
 
