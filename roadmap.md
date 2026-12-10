@@ -1,0 +1,18 @@
+# Tasks
+- [x] Add the supplied app icon, manifest, standalone metadata, and matching favicon.
+- [x] Generate guarded offline support and runtime updates without registering in development or previews.
+- [x] Add and test the install button and Android/iPhone instructions below the mosque button.
+- [x] Verify the successful build, tests, and main prayer/mosque flows.
+- [ ] Verify native installation and offline launch on physical Android/iPhone after publishing; requires deployment and physical devices.
+- [x] Cancel installation and diagnostics, remove app-shell PWA, and ship same-path stale-worker cleanup without changing prayer data.
+- [x] Match and verify the six named remaining mosque photos in list icons and detail headers on mobile and desktop.
+- [ ] Identify IMG-20261204-WA0003.jpg before assigning it to a mosque; awaiting the user's answer.
+- [x] Open available installation confirmation directly, handle unavailable prompts honestly, and test the button flow.
+- [x] Add the five new mosque photos and verify list/detail display.
+- [x] Hold adhan due state with blinking for two minutes before the next countdown.
+- [x] Slightly clarify the main title background and use the official WhatsApp icon.
+- [x] Show iqama due for one minute, prayer time for 15 minutes, and prayer ended for 15 minutes before tomorrow's countdown; test and verify.
+- [x] Reorganize mosque iqama tables into four responsive columns without changing prayer data or other page sections.
+- [x] Keep the due state visible for one minute before counting down to tomorrow; verify timing and the live table.
+- [x] Match the ten named mosque uploads and add their photos to list icons and detail headers only.
+- [x] Verify photo loading, mosque navigation, and save the changes.
