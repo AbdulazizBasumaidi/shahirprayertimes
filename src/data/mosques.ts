@@ -1,65 +1,68 @@
-// أوقات الإقامة: عدد الدقائق بعد الأذان لكل صلاة. لإضافة مسجد أضف سطرًا جديدًا بمعرّف فريد.
-export type Offsets = { fajr: number; dhuhr: number; asr: number; maghrib: number; isha: number };
-import bahameedImg from "@/assets/mosques/bahameed.png";
-import aishaImg from "@/assets/mosques/aisha.png";
-import rahmaShaamilaImg from "@/assets/mosques/rahma-shaamila.png";
-import abubakrImg from "@/assets/mosques/abubakr.webp";
-import zainabImg from "@/assets/mosques/zainab.png";
-import rayyanImg from "@/assets/mosques/rayyan.webp";
-import jannaImg from "@/assets/mosques/janna.webp";
-import talebAlrizqImg from "@/assets/mosques/taleb-alrizq.webp";
-import saberImg from "@/assets/mosques/saber.webp";
-import rahmaImg from "@/assets/mosques/rahma.webp";
-import banwairImg from "@/assets/mosques/banwair.webp";
-import umHatemImg from "@/assets/mosques/um-hatem.webp";
-import rahmanImg from "@/assets/mosques/rahman.webp";
-import imanImg from "@/assets/mosques/iman.png";
-import omarImg from "@/assets/mosques/omar.png";
-import salahuddinImg from "@/assets/mosques/salahuddin.png";
-import shaheerImg from "@/assets/mosques/shaheer.png";
-import ahmedImg from "@/assets/mosques/ahmed.png";
+// أوقات الإقامة: عدد الدقائق بعد الأذان لكل صلاة.
+ // لإضافة مسجد أضف سطرًا جديدًا بمعرّف فريد.
 
-import omarKhattabImg from "@/assets/mosques/omar-khattab.jpg";
-import saeedImg from "@/assets/mosques/saeed.png";
-import noorImg from "@/assets/mosques/noor.png";
-import furqanImg from "@/assets/mosques/furqan.png";
-import hudaImg from "@/assets/mosques/huda.png";
-import bakheetImg from "@/assets/mosques/bakheet.jpg";
-
-export type Mosque = { id: string; name: string; offsets: Offsets; image?: string | undefined };
-
-// صور المساجد (اختياري): أضف معرّف المسجد ورابط صورته هنا.
-const IMAGES: Record<string, string> = {
-  "omar-khattab": omarKhattabImg.url,
-  "saeed": saeedImg.url,
-  "noor": noorImg.url,
-  "furqan": furqanImg.url,
-  "huda": hudaImg.url,
-  "bakheet": bakheetImg.url,
-  iman: imanImg.url,
-  omar: omarImg.url,
-  salahuddin: salahuddinImg.url,
-  shaheer: shaheerImg.url,
-  ahmed: ahmedImg.url,
-  bahameed: bahameedImg.url,
-  aisha: aishaImg.url,
-  "rahma-shaamila": rahmaShaamilaImg.url,
-  abubakr: abubakrImg.url,
-  zainab: zainabImg.url,
-  rayyan: rayyanImg.url,
-  janna: jannaImg.url,
-  "taleb-alrizq": talebAlrizqImg.url,
-  saber: saberImg.url,
-  rahma: rahmaImg.url,
-  banwair: banwairImg.url,
-  "um-hatem": umHatemImg.url,
-  rahman: rahmanImg.url,
+export type Offsets = {
+  fajr: number;
+  dhuhr: number;
+  asr: number;
+  maghrib: number;
+  isha: number;
 };
 
-const m = (id: string, name: string, o: [number, number, number, number, number]): Mosque => ({
-  id, name, image: IMAGES[id], offsets: { fajr: o[0], dhuhr: o[1], asr: o[2], maghrib: o[3], isha: o[4] },
+export type Mosque = {
+  id: string;
+  name: string;
+  offsets: Offsets;
+  image?: string | undefined;
+};
+
+// صور المساجد المحلية داخل public/assets/mosques/
+const IMAGES: Record<string, string> = {
+  "omar-khattab": "/assets/mosques/omar-khattab.jpg",
+  saeed: "/assets/mosques/saeed.png",
+  noor: "/assets/mosques/noor.png",
+  furqan: "/assets/mosques/furqan.png",
+  huda: "/assets/mosques/huda.png",
+  bakheet: "/assets/mosques/bakheet.jpg",
+  iman: "/assets/mosques/iman.png",
+  omar: "/assets/mosques/omar.png",
+  salahuddin: "/assets/mosques/salahuddin.png",
+  shaheer: "/assets/mosques/shaheer.png",
+  ahmed: "/assets/mosques/ahmed.png",
+  bahameed: "/assets/mosques/bahameed.png",
+  aisha: "/assets/mosques/aisha.png",
+  "rahma-shaamila": "/assets/mosques/rahma-shaamila.png",
+  abubakr: "/assets/mosques/abubakr.webp",
+  zainab: "/assets/mosques/zainab.png",
+  rayyan: "/assets/mosques/rayyan.webp",
+  janna: "/assets/mosques/janna.webp",
+  "taleb-alrizq": "/assets/mosques/taleb-alrizq.webp",
+  saber: "/assets/mosques/saber.webp",
+  rahma: "/assets/mosques/rahma.webp",
+  banwair: "/assets/mosques/banwair.webp",
+  "um-hatem": "/assets/mosques/um-hatem.webp",
+  rahman: "/assets/mosques/rahman.webp",
+};
+
+// إنشاء بيانات المسجد
+const m = (
+  id: string,
+  name: string,
+  o: [number, number, number, number, number]
+): Mosque => ({
+  id,
+  name,
+  image: IMAGES[id],
+  offsets: {
+    fajr: o[0],
+    dhuhr: o[1],
+    asr: o[2],
+    maghrib: o[3],
+    isha: o[4],
+  },
 });
 
+// قائمة المساجد وأوقات الإقامة
 export const MOSQUES: Mosque[] = [
   m("shaheer", "جامع شحير", [15, 25, 25, 5, 25]),
   m("abubakr", "جامع أبي بكر الصديق", [15, 25, 25, 4, 25]),
