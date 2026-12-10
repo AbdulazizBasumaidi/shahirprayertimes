@@ -1,0 +1,146 @@
+
+> build
+> vite build
+
+The plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the resolve.tsconfigPaths option. You can remove the plugin and set resolve.tsconfigPaths: true in your Vite config instead.
+vite v8.1.7 building client environment for production...
+✓ 1939 modules transformed.
+computing gzip size...
+.output/public/assets/styles-DVtYxs3J.css                   76.19 kB │ gzip:  13.01 kB
+.output/public/assets/arrow-right-BobMM7bo.js                0.15 kB │ gzip:   0.15 kB
+.output/public/assets/mosques-B-uzWty1.js                    2.09 kB │ gzip:   1.06 kB
+.output/public/assets/AppShell-C9pfhiYW.js                   3.91 kB │ gzip:   2.04 kB
+.output/public/assets/_id-A6wac3yP.js                        4.62 kB │ gzip:   1.68 kB
+.output/public/assets/workbox-window.prod.es5-Bd17z0YL.js    5.65 kB │ gzip:   2.20 kB
+.output/public/assets/routes-DxnYiKrE.js                     8.45 kB │ gzip:   3.10 kB
+.output/public/assets/prayer-CIkpVwln.js                    21.53 kB │ gzip:   3.85 kB
+.output/public/assets/index-BqxtL5O7.js                    390.73 kB │ gzip: 124.01 kB
+
+✓ built in 1.34s
+
+PWA v2.0.0
+mode      generateSW
+precache  5 entries (0.00 KiB)
+files generated
+  dist/client/sw.js
+  dist/client/workbox-111415e1.js
+warnings
+  One of the glob patterns doesn't match any files. Please remove or fix the following: {
+  "globDirectory": "/workspaces/project-revival/dist/client",
+  "globPattern": "**/*.{js,css,html,png,svg,ico,json}",
+  "globIgnores": [
+    "**/node_modules/**/*",
+    "sw.js",
+    "workbox-*.js"
+  ]
+}
+
+vite v8.1.7 building ssr environment for production...
+✓ 99 modules transformed.
+computing gzip size...
+node_modules/.nitro/vite/services/ssr/assets/styles-DVtYxs3J.css                     76.19 kB │ gzip: 13.01 kB
+node_modules/.nitro/vite/services/ssr/assets/empty-plugin-adapters-D9UWiqvJ.js        0.22 kB │ gzip:  0.16 kB
+node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-93bnacr7.js   1.12 kB │ gzip:  0.42 kB
+node_modules/.nitro/vite/services/ssr/assets/_id-Dxk6nl9F.js                          1.22 kB │ gzip:  0.60 kB
+node_modules/.nitro/vite/services/ssr/assets/start-RKGGYzjZ.js                        1.57 kB │ gzip:  0.71 kB
+node_modules/.nitro/vite/services/ssr/assets/mosques-CMMfAr7O.js                      2.78 kB │ gzip:  1.22 kB
+node_modules/.nitro/vite/services/ssr/assets/AppShell-BWjnORyt.js                     2.95 kB │ gzip:  1.37 kB
+node_modules/.nitro/vite/services/ssr/assets/createCsrfMiddleware-B2To0gPJ.js         3.19 kB │ gzip:  1.01 kB
+node_modules/.nitro/vite/services/ssr/index.js                                        4.61 kB │ gzip:  1.92 kB
+node_modules/.nitro/vite/services/ssr/assets/_id-B4rpWRpy.js                          6.86 kB │ gzip:  2.03 kB
+node_modules/.nitro/vite/services/ssr/assets/workbox-window.prod.es5-CkHxznpn.js      7.40 kB │ gzip:  2.60 kB
+node_modules/.nitro/vite/services/ssr/assets/routes-B-hAuGX5.js                       9.21 kB │ gzip:  3.06 kB
+node_modules/.nitro/vite/services/ssr/assets/mosques-OJBH0qYt.js                     12.66 kB │ gzip:  2.29 kB
+node_modules/.nitro/vite/services/ssr/assets/router-BbRHQUMr.js                      13.79 kB │ gzip:  4.28 kB
+node_modules/.nitro/vite/services/ssr/assets/prayer-WAKvMudD.js                      35.55 kB │ gzip:  4.82 kB
+node_modules/.nitro/vite/services/ssr/assets/server-BfIY2pSB.js                      66.50 kB │ gzip: 16.98 kB
+
+✓ built in 397ms
+
+PWA v2.0.0
+mode      generateSW
+precache  5 entries (0.00 KiB)
+files generated
+  dist/client/sw.js
+  dist/client/workbox-111415e1.js
+warnings
+  One of the glob patterns doesn't match any files. Please remove or fix the following: {
+  "globDirectory": "/workspaces/project-revival/dist/client",
+  "globPattern": "**/*.{js,css,html,png,svg,ico,json}",
+  "globIgnores": [
+    "**/node_modules/**/*",
+    "sw.js",
+    "workbox-*.js"
+  ]
+}
+
+
+◐ Building [Nitro] (preset: cloudflare-module, compatibility: 2026-12-10)                           nitro 1:37:43 PM
+✔️ Generated public .output/public                                                                  nitro 1:37:44 PM
+vite v8.1.7 building nitro environment for production...
+
+ WARN  inlineDynamicImports option is ignored because the codeSplitting option is specified.                        
+
+✓ 1971 modules transformed.
+computing gzip size...
+.output/server/_ssr/empty-plugin-adapters-D9UWiqvJ.mjs      0.23 kB │ gzip:   0.16 kB
+.output/server/_chunks/ssr-renderer.mjs                     0.60 kB │ gzip:   0.36 kB
+.output/server/_libs/hookable.mjs                           1.17 kB │ gzip:   0.52 kB
+.output/server/_runtime.mjs                                 1.18 kB │ gzip:   0.57 kB
+.output/server/_tanstack-start-manifest_v-93bnacr7.mjs      1.18 kB │ gzip:   0.45 kB
+.output/server/_id-Dxk6nl9F.mjs                             1.29 kB │ gzip:   0.66 kB
+.output/server/_ssr/start-RKGGYzjZ.mjs                      1.53 kB │ gzip:   0.70 kB
+.output/server/_ssr/createCsrfMiddleware-B2To0gPJ.mjs       3.11 kB │ gzip:   1.01 kB
+.output/server/_ssr/mosques-CMMfAr7O.mjs                    3.44 kB │ gzip:   1.33 kB
+.output/server/_ssr/AppShell-BWjnORyt.mjs                   3.45 kB │ gzip:   1.49 kB
+.output/server/_ssr/ssr.mjs                                 4.55 kB │ gzip:   1.92 kB
+.output/server/_ssr/workbox-window.prod.es5-CkHxznpn.mjs    7.51 kB │ gzip:   2.68 kB
+.output/server/_id-B4rpWRpy.mjs                             8.06 kB │ gzip:   2.12 kB
+.output/server/_ssr/routes-B-hAuGX5.mjs                    10.57 kB │ gzip:   3.17 kB
+.output/server/index.mjs                                   11.93 kB │ gzip:   3.72 kB
+.output/server/_libs/lucide-react.mjs                      12.10 kB │ gzip:   2.67 kB
+.output/server/_libs/tanstack__history.mjs                 12.33 kB │ gzip:   3.66 kB
+.output/server/_ssr/mosques-OJBH0qYt.mjs                   12.70 kB │ gzip:   2.32 kB
+.output/server/_ssr/router-BbRHQUMr.mjs                    14.22 kB │ gzip:   4.33 kB
+.output/server/_libs/h3-v2+rou3+srvx+unenv.mjs             15.94 kB │ gzip:   4.41 kB
+.output/server/_libs/h3+rou3+srvx.mjs                      17.32 kB │ gzip:   4.99 kB
+.output/server/_libs/seroval.mjs                           18.03 kB │ gzip:   4.53 kB
+.output/server/_libs/react+tanstack__react-query.mjs       19.36 kB │ gzip:   5.19 kB
+.output/server/_ssr/prayer-WAKvMudD.mjs                    35.54 kB │ gzip:   4.84 kB
+.output/server/_ssr/server-BfIY2pSB.mjs                    64.94 kB │ gzip:  16.86 kB
+.output/server/_libs/@tanstack/router-core+[...].mjs      109.89 kB │ gzip:  26.07 kB
+.output/server/_libs/tanstack__query-core.mjs             114.56 kB │ gzip:  27.17 kB
+.output/server/_libs/@tanstack/react-router+[...].mjs     717.34 kB │ gzip: 154.00 kB
+
+✓ built in 648ms
+
+PWA v2.0.0
+mode      generateSW
+precache  5 entries (0.00 KiB)
+files generated
+  dist/client/sw.js
+  dist/client/workbox-111415e1.js
+warnings
+  One of the glob patterns doesn't match any files. Please remove or fix the following: {
+  "globDirectory": "/workspaces/project-revival/dist/client",
+  "globPattern": "**/*.{js,css,html,png,svg,ico,json}",
+  "globIgnores": [
+    "**/node_modules/**/*",
+    "sw.js",
+    "workbox-*.js"
+  ]
+}
+
+ℹ️ Using auto generated worker name: abdulazizbasumaidi-project-revival                             nitro 1:37:46 PM
+ℹ️ Generated .output/server/wrangler.json                                                                 1:37:46 PM
+ℹ️ Generated .wrangler/deploy/config.json                                                                 1:37:46 PM
+ℹ️ Generated .output/public/_headers                                                                      1:37:46 PM
+ℹ️ Generated .output/nitro.json                                                                           1:37:46 PM
+
+✔️ You can preview this build using npx vite preview                                                nitro 1:37:46 PM
+✔️ You can deploy this build using npx nitro deploy --prebuilt                                      nitro 1:37:46 PM
+[error] android platform already exists.
+        To re-add this platform, first remove ./android, then run this command again.
+        WARNING: Your native project will be completely removed.
+[error] The web assets directory (./dist) must contain an index.html file.
+        It will be the entry point for the web portion of the Capacitor app.
