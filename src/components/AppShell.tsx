@@ -2,11 +2,26 @@ import { Facebook, Instagram } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 import whatsappAsset from "@/assets/whatsapp.svg";
 
+
 function WhatsAppIcon({ className }: { className?: string }) {
-  return <span
-   aria-hidden
-   className={`inline-block bg-primary-foreground ${className ?? ""}`} style={{ mask: `url(${whatsappAsset}) center / contain no-repeat`, WebkitMask: `url(${whatsappAsset}) center / contain no-repeat` }} />;
+  return (
+    <span
+      aria-hidden="true"
+      className={`inline-block w-5 h-5 bg-primary-foreground ${className ?? ""}`}
+      style={{
+        maskImage: `url("${whatsappAsset}")`,
+        WebkitMaskImage: `url("${whatsappAsset}")`,
+        maskRepeat: "no-repeat",
+        WebkitMaskRepeat: "no-repeat",
+        maskPosition: "center",
+        WebkitMaskPosition: "center",
+        maskSize: "contain",
+        WebkitMaskSize: "contain",
+      }}
+    />
+  );
 }
+
 
 export function useNow(intervalMs = 1000) {
   const [now, setNow] = useState<Date | null>(null);
