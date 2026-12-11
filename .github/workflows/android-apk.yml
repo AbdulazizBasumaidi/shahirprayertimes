@@ -1,3 +1,4 @@
+
 name: Build Android APK
 
 on:
@@ -15,47 +16,67 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # 1. جلب ملفات المشروع
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      # 2. إعداد Node.js
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
 
+      # 3. إعداد Java
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 21
 
+      # 4. إعداد Android SDK
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
-        with:
-          packages: platform-tools
 
+      # 5. تثبيت حزم Android المطلوبة
       - name: Install Android SDK packages
         run: |
-          sdkmanager --install "platform-tools" "platforms;android-37.0" "build-tools;37.0.0"
-          yes | sdkmanager --licenses
+          sdkmanager --install \
+            "platform-tools" \
+            "platforms;android-37.0" \
+            "build-tools;37.0.0" \
+            "build-tools;36.0.0"
 
+      # 6. قبول تراخيص Android
+      - name: Accept Android SDK licenses
+        run: yes | sdkmanager --licenses
+
+      # 7. تثبيت مكتبات المشروع
       - name: Install Node dependencies
         run: npm ci
 
+      # 8. بناء التطبيق ومزامنة Capacitor
       - name: Build web app and sync Capacitor
         run: npm run build:android
 
+      # 9. بناء APK
       - name: Build Debug APK
         run: |
           cd android
           chmod +x gradlew
           ./gradlew --no-daemon assembleDebug
 
+      # 10. إعادة تسمية APK
+      - name: Rename APK
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk \
+          android/app/build/outputs/apk/debug/مواقيت-شحير.apk
+
+      # 11. حفظ APK كملف قابل للتحميل
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: shahir-prayer-times-debug-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          name: مواقيت-شحير-APK
+          path: android/app/build/outputs/apk/debug/مواقيت-شحير.apk
           if-no-files-found: error
           retention-days: 14
